@@ -1,11 +1,13 @@
-# YouTube userscripts
+# Userscripts
 
-Tampermonkey scripts for YouTube, extracted from the existing Brave/Edge installs.
+Tampermonkey userscripts. The YouTube scripts below were extracted from the existing Brave/Edge installs.
+
+## YouTube
 
 | Script | Install |
 | --- | --- |
-| YouTube Reverse Playlist | [Install raw script](https://raw.githubusercontent.com/Pipyakas/youtube-userscripts/main/youtube-reverse-playlist.user.js) |
-| YouTube Timestamp Cleaner | [Install raw script](https://raw.githubusercontent.com/Pipyakas/youtube-userscripts/main/youtube-timestamp-cleaner.user.js) |
+| YouTube Reverse Playlist | [Install raw script](https://raw.githubusercontent.com/Pipyakas/userscript/main/youtube-reverse-playlist.user.js) |
+| YouTube Timestamp Cleaner | [Install raw script](https://raw.githubusercontent.com/Pipyakas/userscript/main/youtube-timestamp-cleaner.user.js) |
 
 ## Install
 

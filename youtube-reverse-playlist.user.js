@@ -7,8 +7,8 @@
 // @run-at       document-start
 // @grant        none
 // @noframes
-// @downloadURL  https://raw.githubusercontent.com/Pipyakas/youtube-userscripts/main/youtube-reverse-playlist.user.js
-// @updateURL    https://raw.githubusercontent.com/Pipyakas/youtube-userscripts/main/youtube-reverse-playlist.user.js
+// @downloadURL  https://raw.githubusercontent.com/Pipyakas/userscript/main/youtube-reverse-playlist.user.js
+// @updateURL    https://raw.githubusercontent.com/Pipyakas/userscript/main/youtube-reverse-playlist.user.js
 // ==/UserScript==
 
 (() => {

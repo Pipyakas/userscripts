@@ -7,8 +7,8 @@
  // @match        https://youtube.com/*
  // @run-at       document-start
  // @grant        none
- // @downloadURL  https://raw.githubusercontent.com/Pipyakas/youtube-userscripts/main/youtube-timestamp-cleaner.user.js
- // @updateURL    https://raw.githubusercontent.com/Pipyakas/youtube-userscripts/main/youtube-timestamp-cleaner.user.js
+ // @downloadURL  https://raw.githubusercontent.com/Pipyakas/userscript/main/youtube-timestamp-cleaner.user.js
+ // @updateURL    https://raw.githubusercontent.com/Pipyakas/userscript/main/youtube-timestamp-cleaner.user.js
  // ==/UserScript==
 
  (() => {
